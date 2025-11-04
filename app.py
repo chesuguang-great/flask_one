@@ -9,3 +9,7 @@ def index():
 @app.route('/hello')
 def hello():
     return 'Hello Wendy!'
+
+@app.route('/todos')
+def todos():
+    return '暂时没有待办列表，棒棒哒！'
